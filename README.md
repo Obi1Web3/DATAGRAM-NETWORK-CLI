@@ -28,7 +28,7 @@ Run the pre-flight node readiness check on an **Ubuntu/Linux VPS** or **Windows*
 **Linux / Ubuntu VPS (Bash):**
 
 ```bash
-git clone [https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI.git](https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI.git)
+git clone https://github.com/Obi1Web3/DATAGRAM-NETWORK-CLI.git
 cd DATAGRAM-NETWORK-CLI
 ./scripts/check-datagram-node.sh
 ```
